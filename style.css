@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#020617;
+    color:white;
+}
+
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#020617,#0f172a,#1d4ed8,#7c3aed);
+    background-size:400% 400%;
+    animation:bg 10s infinite alternate;
+    z-index:-1;
+}
+
+@keyframes bg{
+    0%{
+        background-position:left;
+    }
+
+    100%{
+        background-position:right;
+    }
+}
+
+.slides{
+    width:100vw;
+    height:100vh;
+    position:relative;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    opacity:0;
+    transform:scale(1.1);
+    transition:1s;
+}
+
+.slide.active{
+    opacity:1;
+    transform:scale(1);
+}
+
+h1{
+    font-size:70px;
+    margin-bottom:25px;
+    color:#38bdf8;
+    text-shadow:0 0 25px #38bdf8;
+}
+
+h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+h3{
+    margin-top:15px;
+}
+
+p{
+    font-size:28px;
+    line-height:1.8;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.card{
+    width:280px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+
+    transition:0.5s;
+    animation:float 3s infinite ease-in-out;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card i{
+    font-size:60px;
+    color:#38bdf8;
+}
+
+.big{
+    width:80%;
+}
+
+.list{
+    margin-top:20px;
+}
+
+.list p{
+    margin:15px 0;
+}
+.flow{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+    margin-top:10px;
+}
+.flow div{
+    background:rgba(255,255,255,0.1);
+    padding:15px 30px;
+    border-radius:20px;
+    font-size:22px;
+}
+
+.icon-box i,
+.final-icon i{
+    font-size:120px;
+    margin:30px 0;
+    color:#38bdf8;
+
+    animation:spin 6s linear infinite;
+}
+
+@keyframes spin{
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المكيف الذكي</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- خطوط -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="background"></div>
+
+  <div class="slides">
+
+    <!-- الصفحة 1 -->
+    <section class="slide active">
+      <h1>المكيف الذكي</h1>
+      <h2>نظام ذكي لتوفير الطاقة والتحكم بالتبريد</h2>
+
+      <div class="icon-box">
+        <i class="fa-solid fa-snowflake"></i>
+      </div>
+
+      <p>
+        مشروع هندسي يعتمد على مستشعر حركة للكشف عن وجود الأشخاص داخل الغرفة
+        وتشغيل أو إطفاء المكيف تلقائيًا لتوفير الطاقة.
+      </p>
+    </section>
+
+    <!-- الصفحة 2 -->
+    <section class="slide">
+
+      <h1>فكرة المشروع</h1>
+
+      <div class="card big">
+
+        <p>
+          يعتمد المشروع على مستشعر حركة يقوم بالكشف عن وجود شخص داخل الغرفة.
+        </p>
+
+        <p>
+          عند وجود شخص → يعمل المكيف بشكل طبيعي.
+        </p>
+
+        <p>
+          عند عدم وجود حركة لفترة محددة → يتم تخفيف التبريد أو إطفاء المكيف تلقائيًا.
+        </p>
+
+        <p>
+          وعند عودة الشخص → يعود المكيف للعمل مرة أخرى بشكل تلقائي.
+        </p>
+
+      </div>
+
+    </section>
+    <!-- الصفحة 3 -->
+    <section class="slide">
+      <h1>الهدف من المشروع</h1>
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>توفير الطاقة</h3>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-money-bill"></i>
+          <h3>تقليل الفواتير</h3>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-earth-americas"></i>
+          <h3>حماية البيئة</h3>
+        </div>
+      </div>
+    </section>
+    <!-- الصفحة 4 -->
+    <section class="slide">
+      <h1>المكونات الإلكترونية</h1>
+      <div class="list">
+        <p>🔹 Arduino Uno</p>
+        <p>🔹 PIR Motion Sensor HC-SR501</p>
+        <p>🔹 Relay Module</p>
+        <p>🔹 LED أخضر و LED أحمر</p>
+        <p>🔹 شاشة LCD 16x2</p>
+        <p>🔹 Buzzer</p>
+        <p>🔹 Breadboard + Jumper Wires</p>
+        <p>🔹 Power Bank أو USB</p>
+      </div>
+    </section>
+    <!-- الصفحة 5 -->
+    <section class="slide">
+      <h1>كيف يعمل المشروع؟</h1>
+      <div class="flow">
+        <div>دخول شخص إلى الغرفة</div>
+        <span>⬇</span>
+        <div>المستشعر يكتشف الحركة</div>
+        <span>⬇</span>
+        <div>تشغيل المكيف و LED الأخضر</div>
+        <span>⬇</span>
+        <div>عدم وجود حركة لمدة 30 ثانية</div>
+        <span>⬇</span>
+        <div>إطفاء المكيف وتشغيل LED الأحمر</div>
+      </div>
+    </section>
+    <!-- الصفحة 6 -->
+    <section class="slide">
+      <h1>الشكل النهائي للمشروع</h1>
+      <div class="card big">
+        <p>📦 تصميم مجسم غرفة كرتونية</p>
+        <p>❄️ وضع مجسم مكيف صغير</p>
+        <p>👤 إضافة شخص داخل الغرفة</p>
+        <p>📡 تثبيت المستشعر في السقف</p>
+        <p>💡 LEDات لإظهار حالة التشغيل</p>
+        <p>🖥️ شاشة تعرض حالة النظام</p>
+      </div>
+    </section>
+    <!-- الصفحة 7 -->
+    <section class="slide">
+      <h1>إضافات مستقبلية</h1>
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-temperature-high"></i>
+          <h3>حساس حرارة DHT11</h3>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h3>التحكم بالموبايل</h3>
+        </div>
+        <div class="card">
+          <i class="fa-solid fa-brain"></i>
+          <h3>ذكاء اصطناعي</h3>
+        </div>
+      </div>
+    </section>
+    <!-- الصفحة 8 -->
+    <section class="slide">
+      <h1>خطة العمل</h1>
+      <div class="list">
+        <p>📅 اليوم 1 → شراء القطع وتجربة الأردوينو</p>
+        <p>📅 اليوم 2 → تشغيل مستشعر الحركة</p>
+        <p>📅 اليوم 3 → ربط الريليه والمروحة</p>
+        <p>📅 اليوم 4 → برمجة التشغيل التلقائي</p>
+        <p>📅 اليوم 5 → تصميم المجسم الخارجي</p>
+        <p>📅 اليوم 6 → تجربة المشروع وتصحيح الأخطاء</p>
+        <p>📅 اليوم 7 → تجهيز العرض النهائي</p>
+      </div>
+    </section>
+    <!-- الصفحة 9 -->
+    <section class="slide">
+      <h1>شكرًا لكم</h1>
+      <h2>المكيف الذكي نحو مستقبل أكثر توفيرًا للطاقة</h2>
+      <div class="final-icon">
+        <i class="fa-solid fa-wind"></i>
+      </div>
+    </section>
+  </div>
+  <script src="./js/script.js"></script>
+</body>
+</html>
